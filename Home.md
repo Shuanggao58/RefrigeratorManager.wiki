@@ -7,6 +7,9 @@ This demo video simply shows how our project works: 🔗
 
 Team members:
 Shuang Gao    -
+
 Dong Shang    -
+
 Qingling Cai  -
+
 Yuxin Qin     -
