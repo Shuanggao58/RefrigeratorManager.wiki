@@ -9,8 +9,8 @@ Team members:
 
 Shuang Gao    - @Shuanggao58 @GShuang58 - 2572218G@student.gla.ac.uk
 
-Dong Shang    - @Thomas-Anderson-DS - 
+Dong Shang    - @Thomas-Anderson-DS - 2528225D@student.gla.ac.uk
 
-Qingling Cai  - @Linda0526
+Qingling Cai  - @Linda0526 - 2508394C@student.gla.ac.uk
 
-Yuxin Qin     - @Yuxin-Qin
+Yuxin Qin     - @Yuxin-Qin - 2588583Q@student.gla.ac.uk
