@@ -6,6 +6,7 @@ This project is an embedded system that can be applied to real-time fruit and ve
 This demo video simply shows how our project works: 🔗
 
 Team members:
+
 Shuang Gao    -
 
 Dong Shang    -
