@@ -4,6 +4,7 @@ This is an assignment for team5 in the Embedded Systems Engineering course at th
 This project is an embedded system that can be applied to real-time fruit and vegetable recognition and calorie calculation in smart refrigerators.
 
 This demo video simply shows how our project works: 🔗https://youtu.be/306hyfkdimc
+                                                     https://youtu.be/hmOtw0VM0mc
 
 Team members:
 
