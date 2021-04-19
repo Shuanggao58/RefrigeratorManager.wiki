@@ -7,10 +7,10 @@ This demo video simply shows how our project works: 🔗
 
 Team members:
 
-Shuang Gao    -
+Shuang Gao    - @Shuanggao58 @GShuang58 - 2572218G@student.gla.ac.uk
 
-Dong Shang    -
+Dong Shang    - @Thomas-Anderson-DS - 
 
-Qingling Cai  -
+Qingling Cai  - @Linda0526
 
-Yuxin Qin     -
+Yuxin Qin     - @Yuxin-Qin
